@@ -1,0 +1,87 @@
+MercadoN0ctivex   |   WoW 3.3.5a (12340)   |   3.0.0
+
+INSTALACIÓN
+Cierra WoW y extrae el ZIP dentro de Interface\AddOns.
+Comprueba que la ruta final sea Interface\AddOns\MercadoN0ctivex\MercadoN0ctivex.toc
+Activa MercadoN0ctivex en Accesorios (AddOns) al seleccionar personaje.
+
+ICECROWN  |  EDICIÓN PÚBLICA
+Esta edición no incluye precios precargados. Abre la casa de subastas
+de tu facción y usa /mn scan si no hay una consulta en curso.
+Si actualizas desde una versión anterior, sustituye la carpeta completa
+del addon con el juego cerrado. Conserva WTF para mantener tus datos.
+
+En Icecrown, tras 24 horas, al abrir la subasta se intenta una consulta
+rápida si el servidor lo permite. Si falla se conservan los datos, sin
+iniciar una lectura larga. Otra búsqueda puede cancelar la actualización.
+Usa /mn auto para desactivar o reactivar esta opción. Desactívala antes
+de abrir una subasta neutral. No hay sincronización web en segundo plano.
+
+ACTUALIZACIÓN DESDE MERCADO NORTE 1.0
+Con WoW cerrado, mueve la carpeta anterior MercadoNorte fuera de AddOns.
+Si quieres conservar el último escaneo, antes del primer inicio copia
+WTF\Account\<tu cuenta>\SavedVariables\MercadoNorte.lua en la misma carpeta
+con el nombre MercadoN0ctivex.lua. Conserva el original y no sobrescribas
+una partida de la versión 2.0. El addon reconoce la variable anterior y
+guarda los datos con el nuevo nombre al cerrar sesión normalmente.
+También puedes instalar desde cero y volver a escanear.
+
+ESCANEO MANUAL
+1. Abre la casa de subastas de tu facción.
+2. Haz clic derecho en el icono azul del minimapa o escribe /mn scan.
+3. Espera el resumen en el chat. Deja la subasta abierta y evita hacer otras
+   búsquedas o usar otros escáneres al mismo tiempo. Puedes mover la ventana
+   arrastrando el fondo. Cerrar el panel del addon no cancela el escaneo.
+4. Pasa el ratón por un objeto de tus bolsas o un enlace. La primera línea
+   indica el mínimo por unidad. La siguiente muestra cuánto tendrías que
+   pagar por el lote completo que ofrece ese precio. o = oro, p = plata,
+   c = cobre. Si el precio unitario es fraccionario, se redondea al cobre.
+5. Repite el escaneo cuando quieras actualizar. Fuera de la subasta puedes
+   seguir consultando los precios guardados y su antigüedad.
+
+BUSCAR
+Clic izquierdo en el icono azul o /mn abre y cierra el catálogo. Arrastra el
+icono alrededor del minimapa si coincide con otro botón.
+Busca por parte del nombre en español o inglés, o por ID exacto. Ejemplos
+  /mn orbe congelado
+  /mn frozen orb
+  /mn 43102
+También puedes abrir el panel con /n0x o /mercadon0ctivex.
+- Selecciona una fila para ver su ficha. La rueda y los botones Atrás y Más
+  cambian de página. Arrastra el encabezado para mover la ventana.
+- Pulsa con el botón derecho en una fila para añadir o quitar un favorito.
+  También puedes usar el botón de la ficha. Los favoritos se guardan por cuenta.
+- Todos, Con precio y Favoritos cambian la lista. La X pequeña borra el texto.
+- Pulsa Toda calidad para recorrer rarezas. Clic derecho restablece el filtro.
+- Pulsa Objeto, Precio / unidad o Lotes para ordenar. Repite para invertir.
+- Si no quedan resultados, Ver todo restablece los filtros y la búsqueda.
+
+PRECIOS Y LÍMITES
+Solo se usan ofertas con compra directa. No son precios de ventas cerradas.
+Los lotes se agrupan por ID base, incluidas variantes con sufijos distintos.
+La columna Lotes cuenta las ofertas con compra directa, no las unidades.
+Sin precio puede significar que aún no escaneaste, que no hay compra directa
+o que el objeto no se puede subastar. El catálogo de referencia incluye
+objetos internos y ligados. Puede diferir del reino. Se añaden los objetos
+desconocidos encontrados en el último escaneo. Algunos nombres solo existen
+en inglés. Las búsquedas no requieren conexión con una web externa.
+Se conserva una instantánea por reino y facción. Escanear la subasta neutral
+reemplaza los datos de esa facción. El cliente guarda los cambios al salir
+normalmente o usar /reload una vez terminado el escaneo.
+
+SI NO SE ACTUALIZA
+Usa /mn paginas o Mayús + clic en Escanear para forzar la consulta por
+páginas. Puede tardar varios minutos. El servidor determina la velocidad.
+Si se interrumpe, vuelve a iniciar la lectura. Cancelar o cerrar la subasta
+antes del final conserva la instantánea anterior. Si falta más de un 1 %
+respecto a los registros leídos, se descarta el escaneo. Las omisiones
+menores se indican en el chat. Las ofertas pueden cambiar durante la lectura.
+El addon no compra, puja ni publica objetos.
+
+FUENTES Y LICENCIA
+Código Lua abierto bajo GNU GPL v2. Sin garantía. Ver LICENSE.txt.
+Catalogo.lua adapta los datos de AzerothCore, contribuyentes de AzerothCore,
+seleccionando ID, calidad, nombre inglés y traducción esES de estas tablas
+https://github.com/azerothcore/azerothcore-wotlk/tree/master/data/sql/base/db_world
+item_template.sql e item_template_locale.sql. Los iconos se leen del cliente.
+Proyecto independiente sin afiliación con Warmane ni Blizzard.
