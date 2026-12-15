@@ -1,0 +1,7 @@
+## Interface: 30300
+## Title: MercadoN0ctivex
+## Notes: Precios de subasta y catálogo de objetos de Rasganorte.
+## Version: 3.0.0
+## SavedVariables: MercadoN0ctivexDB
+Catalogo.lua
+MercadoN0ctivex.lua
